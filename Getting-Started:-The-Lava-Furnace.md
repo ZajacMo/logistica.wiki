@@ -1,0 +1,17 @@
+In order to construct all other Logistica machines, you need a unique material: `Silverin Crystals`.
+
+`Silverin Crystals` are produced when Silver Sand is melted with lava and then rapidly cooled down with ice. This is achieved by using the Lava Furnace.
+
+# The Lava Furnace
+
+The recipe to make the lava furnace uses 2 `Clay` Blocks, 1 `Obsidian Brick`, 2 `Empty Buckets` and 4 `Steel Ingots` arranged like so:
+
+![image](https://github.com/ZenonSeth/logistica/assets/118483769/b4d0fa43-e89f-4e10-b06b-6601cc2a4021)
+
+When you open the furnace's UI, there is a `[?]` button in the upper right corner that will show you the unique recipes that it can make.
+
+The recipe to make 1 `Silverin Crystal` uses 1 `Silver Sand` and 1 `Ice` (which has a 50% chance of not being used), as well as about 50 milibuckets of Lava (that's 50/1000 of a full bucket, meaning 1 bucket of fuel can make 20 `Silverin Crystals`)
+
+Recipe for `Silverin Crystals`:
+
+![image](https://github.com/ZenonSeth/logistica/assets/118483769/cf9ae258-992a-4865-80ad-0f20831fe06b)
