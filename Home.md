@@ -1,3 +1,9 @@
 # Logistica
 Logistica is an item transport, distribution, and storage mod for Minetest.
 
+![logo_1](https://github.com/ZenonSeth/logistica/assets/118483769/888d1024-b253-47d3-8f5a-3082bc75257c)
+
+The main principle behind this mod is that no item moves unless it is requested somewhere.
+
+The mod also provides upgradable mass-storage for items, and a toolbox with a large inventory for storing tools and non-stackable items.
+
