@@ -7,3 +7,4 @@ The main principle behind this mod is that no item moves unless it is requested 
 
 The mod also provides upgradable mass-storage for items, and a toolbox with a large inventory for storing tools and non-stackable items.
 
+To get started, see the side bar - the first step to getting things ready for the mod are in the [Getting Started](https://github.com/ZenonSeth/logistica/wiki/Getting-Started:-The-Lava-Furnace) page.
