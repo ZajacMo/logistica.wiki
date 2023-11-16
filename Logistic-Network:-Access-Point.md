@@ -1,16 +1,16 @@
 The `Access Point` is a single point of access for all storage on the network.
 
-![image](https://github.com/ZenonSeth/logistica/assets/118483769/0a5cb93a-45fe-4411-8df8-be067a5bc30d)
+![access_point](https://github.com/ZenonSeth/logistica/assets/118483769/0f4612da-9724-481e-8d5f-f7052dd9d7a9)
 
-The Access Point provides easy access to all Storage devices (speicifically: any Mass Storage, Tool Box or Passive Supply Chests) on the network under one modern interface. 
+The Access Point provides easy access to all Storage devices (specifically: any Mass Storage, Tool Box or Passive Supply Chests) on the network under one modern interface. 
 
-It can both take and insert items into the network's storage. 
+It can both take and insert items into the network's storage. It also provides a Crafting Grid built into it for convenience.
 
 ## Searching by text
 
-You can also enter a search term to show items that match. 
+You can enter a search term to show items that term. 
 
-A special search term is `groups:some_group` which will specifically match only items that have `some_group`, e.g. entering `group:flower` will display all flowers added by any mod.
+A special search can be done by padding the `groups:` prefix, for example `groups:flower` which will specifically match only items that have `flower` group set, thus it will display all flowers added by any mod.
 
 ## Filtering 
 
