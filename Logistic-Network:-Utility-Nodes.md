@@ -1,0 +1,23 @@
+# Vaccuum Supply Chest
+
+![Vaccuum Supply Chest](https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExd2lnaHRiZXdqMWE0ZWZrZHA0bWVodHp1cG14amp3Z3l3cGMycndkbiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/5FMM3HlwCoUeieRRAg/giphy.gif) 
+![vaccuum_chest_ui_small](https://github.com/ZenonSeth/logistica/assets/118483769/1325d6ea-8d29-4862-9e6c-f97b96209ef1)
+
+
+The Vaccuum Supply Chest acts like a regular Supply chest, providing items to the network when there's requests or storage pulls items. There are two differences:
+
+1. As the name indicates, the Vaccuum chest will collect nearby dropped items, up to a distance of 3 blocks, into its inventory, automatically making them available for the Network.
+2. It cannot be used by the Network to store items in it (unlike regular Supply Chests which can be configured to allow storing from the Network)
+
+
+The on/off switch in the Vaccuum Chests's inventory enables whether the chest will be collecting nearby items or not.
+
+# Trashcan
+
+![trashcan](https://github.com/ZenonSeth/logistica/assets/118483769/d18ec686-6296-45a2-bf28-019e9bb0cf4c)
+
+The trashcan is a node that deletes items. You can use it stand-alone without connecting it to a network - any time you delete an item it goes into the Last Deleted Item slot, allowing you to recover the very last item you deleted.
+
+Alternatively, you can also connect the Trashcan to a network. When connected it will delete any items that Network Importers push into the network that cannot be stored elsewhere. 
+
+If you only want to delete specific items from the network (instead of all excess items) you can configure that with the filter slot - the the Trashcan will delete only items configured in its filter list.
