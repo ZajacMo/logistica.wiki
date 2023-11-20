@@ -18,6 +18,10 @@ The on/off switch in the Vaccuum Chests's inventory enables whether the chest wi
 
 The Cobble Generator Supplier acts as a supplier that generates Cobble and stores a small buffer in its inventory, providing it as a passive supply to the Network its connected to. By default it produces 1 Cobble every 2 seconds, but can be upgraded to produce up to 4 every 2 seconds.
 
+Why a Cobble Generator when it's possible to make one with Lava and Water and a Node Breaker?
+
+The answer is: to reduce lag. Breaking a node causes a rather expensive update to the world, recalculating lighting and getting lava or water flowing updates to trigger. Instead, the Cobble Gen provides a far less intensive way to generate Cobble while still requiring the same materials - lava and water.
+
 # Trashcan
 
 ![trashcan](https://github.com/ZenonSeth/logistica/assets/118483769/d18ec686-6296-45a2-bf28-019e9bb0cf4c)
