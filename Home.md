@@ -9,6 +9,4 @@ The mod also provides upgradable mass-storage for items, and a toolbox with a la
 
 To get started, see the side bar - the first step to getting things ready for the mod are in the [Getting Started](https://github.com/ZenonSeth/logistica/wiki/Getting-Started:-The-Lava-Furnace) page.
 
-Example small setup with Mass Storage completely automating a Furnace, and an Access Point for easy access to all Storage:
-
-![image](https://github.com/ZenonSeth/logistica/assets/118483769/d81edfce-7a43-4415-a07e-d08bf873a7cf)
+![setup_v2](https://github.com/ZenonSeth/logistica/assets/118483769/a58c3601-b563-48e4-af65-3e18e985f2c3)
