@@ -12,6 +12,12 @@ The Vaccuum Supply Chest acts like a regular Supply chest, providing items to th
 
 The on/off switch in the Vaccuum Chests's inventory enables whether the chest will be collecting nearby items or not.
 
+# Cobble Generator Supplier
+
+![cobblegen_supplier](https://github.com/ZenonSeth/logistica/assets/118483769/0a65266c-7998-44aa-8b77-1abd78cf3dee)
+
+The Cobble Generator Supplier acts as a supplier that generates Cobble and stores a small buffer in its inventory, providing it as a passive supply to the Network its connected to. By default it produces 1 Cobble every 2 seconds, but can be upgraded to produce up to 4 every 2 seconds.
+
 # Trashcan
 
 ![trashcan](https://github.com/ZenonSeth/logistica/assets/118483769/d18ec686-6296-45a2-bf28-019e9bb0cf4c)
