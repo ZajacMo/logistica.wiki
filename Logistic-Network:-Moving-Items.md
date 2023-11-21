@@ -1,8 +1,6 @@
-# Moving Items in/out the Network
-
 Items on the Logistics Network won't move unless they are needed, or can be stored somewhere. To achieve this there are 2 machines:
 
-## Network Importer
+# Network Importer
 
 ![image](https://github.com/ZenonSeth/logistica/assets/118483769/44aa1e86-f439-4cf7-9f9e-2f1b79cf015b)
 
@@ -30,7 +28,7 @@ There's 2 version of the Network Importer:
 
 Note that how many items can be sent at one time to a Requester is still limited by the Requester itself (meaning an Item Requester will only receive 1 item, while a Stack Requester will receive up to 99). However when sending to Mass Storage or Passive Supply chests, the full stack the importer is capable of taking will be sent.
 
-## Request Inserter
+# Request Inserter
 
 ![image](https://github.com/ZenonSeth/logistica/assets/118483769/5f9c85dd-2be3-4d49-9c32-87e5567ce9d1)
 
@@ -49,8 +47,8 @@ If the target inventory of has at least as many, or more, items as the requester
 
 Request Inserters check for to obtain the items in the following order:
 
-1. Mass Storage or Tool Box nodes (depending if item it needs)
-2. Passive Supplier Chests
+1. Passive Supplier Chests
+2. Mass Storage or Tool Box nodes (depending if item it needs)
 
 There's two variation of the Request Inserter:
 
