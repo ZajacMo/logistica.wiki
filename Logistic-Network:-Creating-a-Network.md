@@ -26,6 +26,6 @@ Note that Cables are the only way to extend a network's reach - meaning, machine
 The Toggleable Cable works exactly like a regular cable, but can be right-clicked (aka used) to disconnect it from all other surrounding machines.
 This allows you to make parts of your network easy to disconnect when you don't want to use them (For example, a disconnecting an auto-furnace setup when you don't need it anymore)
 
-## Checking a Network
+# Checking which Network a cable or machine is connected to
 
 You can use the Hyperspanner tool on a Logistica node to check which network, if any, that node is connected to.
