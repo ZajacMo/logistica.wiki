@@ -1,8 +1,6 @@
-# Network Storage
-
 Storage nodes don't need a network to store items, and can be used standalone. However connecting any of them to a network will make the content of that storage available to the network, except where limited by the node's configuration.
 
-## Mass Storage
+# Mass Storage
 
 Mass Storage provides an easy way to store stackable items. 
 
@@ -21,7 +19,7 @@ Features:
 - Can quickly deposit items by punching it with a stack or sneak-punching it for deposit all stack items from your inventory
 - Pull items on/off: When On this storage will actively try to pull from Passive Supplier Chests
 
-## Tool Box
+# Tool Box
 
 ![image](https://github.com/ZenonSeth/logistica/assets/118483769/36d7bdf9-3a68-4099-b7d0-78a0a5ef472f)
 ![image](https://github.com/ZenonSeth/logistica/assets/118483769/27f17906-5b12-409b-833e-0b01293d485b)
@@ -31,7 +29,7 @@ The Tool Box provides a large number of storage slots -- but it can only store t
 
 You can also choose to sort the stored tools by Name, Mod or Wear.
 
-## Passive Supplier Chest
+# Passive Supplier Chest
 
 ![image](https://github.com/ZenonSeth/logistica/assets/118483769/2ca8abe4-d194-488f-ac80-049ec91fd36b)
 
