@@ -40,7 +40,10 @@ The Wireless Upgrader also has a "Hard Mode" toggleable via settings (see below)
 Some aspects of the Wireless Access Pad and the Wireless Upgrader are configurable via minetest.conf (see settingtypes.txt in the root folder)
 
 These are the configuration options available:
+
 `logistica_wap_max_range` : Max range for the Wirless Access Pad, in nodes. Default `64000`.
+
 `logistica_wap_upgrade_step` : How much distance each upgrade to the WAP adds. Default `250`.
+
 `logistica_wifi_upgrader_hard_mode` : Make Wireless Upgrader's minigame harder. Default `false`
 
