@@ -6,6 +6,8 @@ The Access Point provides easy access to all Storage devices (specifically: any 
 
 It can both take and insert items into the network's storage. It also provides a Crafting Grid built into it for convenience.
 
+You can also access an Access Point and all its features remotely using a [Wireless Access Pad](https://github.com/ZenonSeth/logistica/wiki/Logistic-Network:-The-Wireless-Access-Pad) synced to the Access Point.
+
 ## Searching by text
 
 You can enter a search term to show items that term. 
