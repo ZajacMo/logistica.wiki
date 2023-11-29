@@ -52,5 +52,5 @@ The Revered Polarity Photonizer does the opposite - it takes wave packets and co
 # Wireless Crystal
 ![image](https://github.com/ZenonSeth/logistica/assets/118483769/b636abef-254c-4a58-b472-15fe104def0d)
 
-The wireless crystal is an essential component to crafting the Wireless Access Pad and Wireless upgrader.
-It is made in the Lava Furnace from a Silverin Crystal and using a Mese Crystal as an additive. See furnace's built-in recipe guide for details.
+The wireless crystal is an essential component to crafting the Wireless Access Pad and Wireless Upgrader.
+It is made in the Lava Furnace from 1 `Silverin Crystal` and using 1 `Mese Crystal` as an additive. See furnace's built-in recipe guide for details.
