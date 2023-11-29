@@ -7,9 +7,9 @@ Mass Storage provides an easy way to store stackable items.
 ![image](https://github.com/ZenonSeth/logistica/assets/118483769/a6c71d0a-04da-4da1-8a03-d021706d087f)
 
 
-Mass Storage box provide 1024 item storage for up to 8 different item types by default. This capacity can be upgraded with 4 upgrade lots and 2 different upgrades.
+Mass Storage box provide 1024 item storage for up to 8 different item types by default. This capacity can be upgraded with 4 upgrade lots and 2 different upgrades. Mass Storage needs to be configured with the exact items to store.
 
-Mass Storage are the first place a Requester will look for to fulfil item requests. Mass Storage needs to be configured with the exact items to store.
+You can collectively access all Mass Storage on a particular network from an Access Point/Wireless Access Pad.
 
 Features:
 - Can be dug and keeps its Inventory when placed again, allowing easy moving of stored items
@@ -35,4 +35,4 @@ You can also choose to sort the stored tools by Name, Mod or Wear.
 
 A Passive Supplier Chest acts as a regular chest, and a source for items for network requests. 
 
-It has a small inventory, but any item can be put in it. Passive Supplier Chests won't actively push items into the network, but Demanders and Mass Storage nodes can both take items from Suppliers when needed. Passive Supplier Chests have a toggle if they should also accept items to be store din them from Network Importers.
+It has a small inventory, but any item can be put in it. Passive Supplier Chests won't actively push items into the network, but Demanders and Mass Storage nodes can both take items from Suppliers when needed. Passive Supplier Chests have a toggle if they should also accept items to be stored in them from Network Importers.
