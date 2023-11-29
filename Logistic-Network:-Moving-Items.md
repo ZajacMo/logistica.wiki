@@ -8,7 +8,7 @@ Network Importer are used to automatically take items from other nodes (e.g. fur
 
 To get a Network Importer working you must:
 
-1. Place it facing a node that has an inventory it can access. You can sneak + punch an importer to see its input position.
+1. Place it facing a node that has an inventory it can access. Sneak + punch an importer to see its input position.
 2. Select which inventory of the target node to take from - some nodes have multiple inventories, and one must be selected.
 3. Make sure you press the Enable button to enable its functionality.
 
@@ -21,6 +21,7 @@ Network Importers prioritize where they put their items in this order:
 1. Fill the requests of any Requesters on the network
 2. Fill any Mass Storage that can handle this item
 3. Fill any passive supply chests (if the chests are configured to accept items from the network)
+4. Trash the item if there's any Trashcans connected that accept this kind of item. (see [Trashcan](https://github.com/ZenonSeth/logistica/wiki/Logistic-Network:-Utility-Nodes#trashcan))
 
 There's 2 version of the Network Importer:
 - `Slow Network Importer`: Takes up to 10 items from a slot at a time, and tries to insert it in the network.
@@ -47,8 +48,8 @@ If the target inventory of has at least as many, or more, items as the requester
 
 Request Inserters check for to obtain the items in the following order:
 
-1. Passive Supplier Chests
-2. Mass Storage or Tool Box nodes (depending if item it needs)
+1. Any Suppliers (e.g. Passive Supply Chest, Vaccuum Chest, Cobble Gen Supplier or Crafting Supplier)
+2. Mass Storage or Tool Box nodes (depending on the item needed)
 
 There's two variation of the Request Inserter:
 
