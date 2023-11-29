@@ -23,7 +23,7 @@ Note that Cables are the only way to extend a network's reach - meaning, machine
 
 ![cable_toggleable](https://github.com/ZenonSeth/logistica/assets/118483769/1aafcd4b-d4eb-463f-bca9-1ccddd69f278)
 
-The Toggleable Cable works exactly like a regular cable, but can be right-clicked (aka used) to disconnect it from all other surrounding machines.
+The Toggleable Cable works exactly like a regular cable, but can be right-clicked (aka used) to disconnect it from all other surrounding cables or machines.
 This allows you to make parts of your network easy to disconnect when you don't want to use them (For example, a disconnecting an auto-furnace setup when you don't need it anymore)
 
 # Cable Size Settings
