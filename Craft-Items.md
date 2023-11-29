@@ -2,10 +2,9 @@
 
 As mentioned in the [getting started](Getting-Started:-The-Lava-Furnace) page, `Silverin Crystals` are produced in the Lava Furnace.
 
-Along with being used for machine production, they can also be placed in the world:
+Along with being used for machine production, they can also be placed as a node in the world:
 
 ![image](https://github.com/ZenonSeth/logistica/assets/118483769/4f8bf087-fc0d-4116-8326-b7e22b2a6c63)
-
 
 The crystals are the base for other craft items, some of which can be made in the regular crafting grid, some of which require the use of the Lava Furnace (and are listed in the Lava Furnace's built-in crafting guide)
 
@@ -50,3 +49,8 @@ The Photonizer's job is to convert matter, aka items, into wave packets which ca
 
 The Revered Polarity Photonizer does the opposite - it takes wave packets and converts them into items. Thus it is used in many machines that are capable of taking items from the Logistics Network.
 
+# Wireless Crystal
+![image](https://github.com/ZenonSeth/logistica/assets/118483769/b636abef-254c-4a58-b472-15fe104def0d)
+
+The wireless crystal is an essential component to crafting the Wireless Access Pad and Wireless upgrader.
+It is made in the Lava Furnace from a Silverin Crystal and using a Mese Crystal as an additive. See furnace's built-in recipe guide for details.
