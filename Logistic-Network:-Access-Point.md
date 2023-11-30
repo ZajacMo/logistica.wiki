@@ -1,6 +1,7 @@
 The `Access Point` is a single point of access for all storage on the network.
 
-![access_point](https://github.com/ZenonSeth/logistica/assets/118483769/0f4612da-9724-481e-8d5f-f7052dd9d7a9)
+![access_point_v2](https://github.com/ZenonSeth/logistica/assets/118483769/0ecfd1dc-239a-42eb-ba0b-ddf9360203aa)
+
 
 The Access Point provides easy access to all Storage devices, and a few other machines - specifically: any Mass Storage, Tool Box, Passive Supply Chests, Vaccuum Supply Chests, Cobble Gen Suppliers and the Crafting Supplier - under one modern interface. 
 
@@ -36,6 +37,15 @@ Items can also sorted by
 Some items, usually tools, have other information stored in them, like wear, descriptions or more complex metadata. 
 
 If "Use Metadata" is ON, the Access Point will display these items individually. If it's OFF, the Access Point will group items with the same name, but different metadata into 1 stack. When taking such an item when Use Metadata is OFF, you will still receive an actual item with the correct wear and metadata, but it will be picked at random from the network.
+
+## Liquid Storage
+
+Below the Metadata button is a small section where the Access Point will show any [Reservoirs](https://github.com/ZenonSeth/logistica/wiki/Logistic-Network:-Liquid-Storage) connected to the network.
+
+- You can use the two arrows to cycle through all liquids (if there are any).
+- To deposit a liquid, just put a full bucket into the slot below the liquid image. It does not matter which liquid is selected for this, the Access Point will attempt to deposit it into the fullest applicable Reservoir, or assign the next smallest empty reservoir, if one is available.
+- To withdraw a liquid, first select which liquid you want, then put an Empty Bucket into the slot below. The liquid will be taken from the least-full Reservoir holding that liquid type on the Network.
+
 
 ## Taking items from the Network
 
