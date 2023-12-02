@@ -9,4 +9,4 @@ The mod also provides upgradable mass-storage, an Access Point for central acces
 
 To get started see the side bar - the first step are in the [Getting Started](https://github.com/ZenonSeth/logistica/wiki/Getting-Started:-The-Lava-Furnace) page.
 
-![setup_v2](https://github.com/ZenonSeth/logistica/assets/118483769/a58c3601-b563-48e4-af65-3e18e985f2c3)
+![logistica_setup_v4](https://github.com/ZenonSeth/logistica/assets/118483769/107a44c1-d8e6-476e-b9a1-e4de4112d54f)
