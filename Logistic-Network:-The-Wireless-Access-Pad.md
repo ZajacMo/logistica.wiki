@@ -4,7 +4,12 @@
 ![the_wap_recipe](https://github.com/ZenonSeth/logistica/assets/118483769/f1429ab6-ea74-4029-8695-5b4f6153a596)
 
 
-The Wireless Access Pad is a handheld device that allows you to access your Network Storage from potentially unlimited distance by synchronizing to an Access Point on your network.
+The Wireless Access Pad is a handheld device that allows you to access your Network Storage from potentially unlimited distance by synchronizing to an [Access Point](https://github.com/ZenonSeth/logistica/wiki/Logistic-Network:-Access-Point) on your network.
+
+It provides the exact same interface as the [Access Point](https://github.com/ZenonSeth/logistica/wiki/Logistic-Network:-Access-Point):
+
+![image](https://github.com/ZenonSeth/logistica/assets/118483769/2040f7a2-18ed-4fb8-ad98-151d457b868e)
+
 
 A video guide is available here: https://youtu.be/tx3YbpxHEdM
 
