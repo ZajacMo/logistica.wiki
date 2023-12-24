@@ -12,6 +12,16 @@ The Vaccuum Supply Chest acts like a regular Supply chest, providing items to th
 
 The on/off switch in the Vaccuum Chests's inventory enables whether the chest will be collecting nearby items or not.
 
+# Lava Furnace Fueler
+
+<img width="500" src="https://github.com/ZenonSeth/logistica/assets/118483769/a9713668-800e-4e11-a27d-c3754d7653f9"/>
+
+<img width="500" src="https://github.com/ZenonSeth/logistica/assets/118483769/38136845-e68d-470f-b482-248f108d5fad"/>
+
+The Lava Furnace Fueler is a Network-connected machine that will attempt to re-fuel a [Lava Furnace](https://github.com/ZenonSeth/logistica/wiki/Getting-Started:-The-Lava-Furnace#the-lava-furnace) from any [Reservoirs](https://github.com/ZenonSeth/logistica/wiki/Logistic-Network:-Liquid-Storage#reservoirs) containing Lava that are connected to the network, thus allowing Automation of the Lava Furnace.
+
+When configured with a minimum level, it will refuel the Lava Furnace it points to by 1 bucket if the Lava Furnace's level is or drops below the set minimum fuel level. Note that you must have [Reservoirs](https://github.com/ZenonSeth/logistica/wiki/Logistic-Network:-Liquid-Storage#reservoirs) containing Lava connected to the same network and that the Fueler will take 1 bucket at a time each time it refuels a Lava Furnace.
+
 # Cobble Generator Supplier
 
 ![cobblegen_supplier](https://github.com/ZenonSeth/logistica/assets/118483769/0a65266c-7998-44aa-8b77-1abd78cf3dee)
