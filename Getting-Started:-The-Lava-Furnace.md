@@ -10,6 +10,8 @@ The recipe to make the lava furnace uses 2 `Clay` Blocks, 1 `Obsidian Brick`, 2 
 
 ![image](https://github.com/ZenonSeth/logistica/assets/118483769/b4d0fa43-e89f-4e10-b06b-6601cc2a4021)
 
+As its name implies, the Lava Furnace can only be fueled by Lava. You can place Lava Buckets into the slot below the Lava gauge to fuel it manually, and later on, once you have access to other machines, it's possible to automate refueling the Lava Furnace using a [Lava Furnace Fueler](https://github.com/ZenonSeth/logistica/wiki/Logistic-Network:-Utility-Nodes#lava-furnace-fueler).
+
 When you open the furnace's UI, there is a `[?]` button in the upper right corner that will show you the unique recipes that it can make.
 
 The recipe to make 1 `Silverin Crystal` uses 1 `Silver Sand` and 1 `Ice` (which has a 50% chance of not being used), as well as about 50 milibuckets of Lava (that's 50/1000 of a full bucket, meaning 1 bucket of fuel can make 20 `Silverin Crystals`)
