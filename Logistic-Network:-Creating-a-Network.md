@@ -26,6 +26,14 @@ Note that Cables are the only way to extend a network's reach - meaning, machine
 The Toggleable Cable works exactly like a regular cable, but can be right-clicked (aka used) to disconnect it from all other surrounding cables or machines.
 This allows you to make parts of your network easy to disconnect when you don't want to use them (For example, a disconnecting an auto-furnace setup when you don't need it anymore)
 
+# Embedded Cable
+
+![embedded cable](https://github.com/ZenonSeth/logistica/assets/118483769/9c95aed9-3b25-4622-9853-f3a33b4ebe4f)
+
+The `Embedded Cable` is a full block that acts like a cable, allowing cables to be run through walls without leaving visible gaps. 
+
+It's made by placing `Silverin Plate`, `Optic Cable`, `Silverin Plate` vertically on a regular crafting grid.
+
 # Cable Size Settings
 The default cable size may be too small for some people's liking, so a setting is included to change it:
 
