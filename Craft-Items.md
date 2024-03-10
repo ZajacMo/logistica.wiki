@@ -36,6 +36,12 @@ Made in the normal crafting grid by putting 1 `Silverin Mirror Box` on top of 1 
 
 In addition to being used for the construction of almost all machines, the `Silverin Plate` can be placed and rotated freely as a node in the world to provide a working surface.
 
+# Silverin Block
+
+<img width="450" src="https://github.com/ZenonSeth/logistica/assets/118483769/cc9ac5f4-c253-4c37-8b39-a86880cdeff0" />
+
+This is a simple decorative full-block node that is made by placing 3 `Silverin Plate`s horizontally on a regular crafting grid.
+
 # Photonizer` and `Photonizer (Reversed Polarity)
 ![image](https://github.com/ZenonSeth/logistica/assets/118483769/35512e8f-a262-463f-a4e5-5618590ea20d)
 ![image](https://github.com/ZenonSeth/logistica/assets/118483769/36a09c7a-60a5-473c-8888-a80210611413)
