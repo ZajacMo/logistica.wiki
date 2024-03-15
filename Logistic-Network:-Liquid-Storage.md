@@ -30,6 +30,8 @@ To use a Pump:
 - Enable the machine via its GUI
 - The Pump will first fill out any adjacent Reservoirs before attempting to fill any Network-connected Reservoirs
 
+Note that Renewable liquids (like Water) are **not** taken by the pump, allowing you to essentially have an unlimited supply of Water in your Logistics Network.
+
 # Bucket Filler
 
 ![bucket_filler](https://github.com/ZenonSeth/logistica/assets/118483769/f9907721-2a33-494d-8acf-4636d7e677cc)
