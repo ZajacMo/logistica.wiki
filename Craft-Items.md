@@ -36,6 +36,17 @@ Made in the normal crafting grid by putting 1 `Silverin Mirror Box` on top of 1 
 
 In addition to being used for the construction of almost all machines, the `Silverin Plate` can be placed and rotated freely as a node in the world to provide a working surface.
 
+# Compression Tank
+![image](https://github.com/ZenonSeth/logistica/assets/118483769/1315f2a1-5fa7-486b-856f-6ad5c5c072d1)
+
+The `Compression Tank` is a craft item used for making reservoirs and pumps. Two compression tanks are made at a time, from 4 `Silverin Plate`s arranged like so in the crafting grid:
+
+```
+|   | S |   |
+| S |   | S |
+|   | S |   |
+```
+
 # Silverin Block
 
 <img width="450" src="https://github.com/ZenonSeth/logistica/assets/118483769/cc9ac5f4-c253-4c37-8b39-a86880cdeff0" />
