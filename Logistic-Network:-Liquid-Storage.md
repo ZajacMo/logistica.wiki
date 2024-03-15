@@ -16,6 +16,49 @@ Reservoirs come in 2 variations:
 - Silverin: Stores up to 32 buckets of liquid
 - Obsidian: Stores up to 128 buckets of liquid
 
+# Pump
+
+![logistica_pump](https://github.com/ZenonSeth/logistica/assets/118483769/acb8e248-03b7-4b78-a389-97fa327a610b)
+
+The Pump is a machine that can automatically collect liquid nodes from the world and fill up Reservoirs.
+
+To use a Pump:
+- Place it directly above the liquid level, as in screenshot above, (no air gaps or solid blocks between - it there are gaps/nodes it won't work!)
+- Connect reservoirs by one of 2 methods:
+  1. Place Reservoirs directly adjacent to it, up to 4, one on each side - no Network connection required
+  2. Connect the Pump to a network on which Reservoirs are also connected
+- Enable the machine via its GUI
+- The Pump will first fill out any adjacent Reservoirs before attempting to fill any Network-connected Reservoirs
+
+# Bucket Filler
+
+![bucket_filler](https://github.com/ZenonSeth/logistica/assets/118483769/f9907721-2a33-494d-8acf-4636d7e677cc)
+
+The Bucket Filler machine connects to a network and can provide the specified filled bucket **On-Demand** (meaning only when something on the network needs it), much like crafting suppliers provide items on-demand.
+
+To use it:
+- Place Bucket Filler so it connects to network
+- Either provide empty buckets in its inventory, or ensure empty buckets are available as a supply on the network
+- Select the type of filled Bucket you want the machine to provide
+- You can also take filled buckets from it, or from an Access Point/Wireless Access Pad on the same network
+
+# Bucket Emptier
+
+![bucket_emptier](https://github.com/ZenonSeth/logistica/assets/118483769/23fddce3-93ef-4a0e-b4fe-240c9291c337)
+
+The Bucket Emptier accepts filled buckets into its inventory and attempts to empty them into any applicable reservoirs connected to the network.
+The resulting Empty Buckets are put in its output slot, and become available as a passive supply of empty buckets to the connected network
+
+Notes:
+- The Bucket Emptier's input inventory (where filled buckets go) is accessible by a Requester, which can insert items into it.
+- The machine has to be turned on to start processing filled buckets.
+- If no reservoir can accept the liquid, it will cycle to the next slot in its input.
+
 ## Related Settings
 - The large Reservoir (the Obsidian variant) can be enabled/disabled via settings:
 `logistica_enable_large_liquid_tank` : Enable the Large Liquid Tank, default `true`
+
+The Pump's range can also be configured via 2 settings:
+
+- `logistica_pump_max_range` (Sets from how far sideways from the Liquid Pump it can take liquids from) int, default value: `5`, range: `1-10`
+- `logistica_pump_max_depth` (Sets how far below the Liquid Pump it can take liquids from) int, default value: `5`, range: `1-32`
