@@ -1,7 +1,6 @@
 # Reservoirs
 
-![image](https://github.com/ZenonSeth/logistica/assets/118483769/f45ce650-ab6c-468c-9993-c2755b95adbf)
-
+![logistica_reservoirs](https://github.com/ZenonSeth/logistica/assets/118483769/0317a6ae-952f-4a40-a365-8d4c2936d753)
 
 Reservoirs are portable nodes capable of storing liquids. 
 
