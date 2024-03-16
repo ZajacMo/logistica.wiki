@@ -20,6 +20,6 @@ The recipe to make 1 `Silverin Crystal` uses 1 `Silver Sand` and 1 `Ice` (which 
 
 Recipe for `Silverin Crystals`:
 
-![image](https://github.com/ZenonSeth/logistica/assets/118483769/cf9ae258-992a-4865-80ad-0f20831fe06b)
+![NEW silverin crystal recipe](https://github.com/ZenonSeth/logistica/assets/118483769/63d3b41d-bacd-4088-bdc8-97ea132678f2)
 
 > **Note if using MCL**: The recipe for making `Silverin Crystals` uses regular `Sand` instead of `Silver Sand`
