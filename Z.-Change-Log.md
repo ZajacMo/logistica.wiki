@@ -1,13 +1,14 @@
 # Change Log
 
+- 0.9.16: Fix to allow 'swapping' items from access point by delaying take from network until on_take
 - 0.9.15: Fix bug with access point swapping items to wrong item mid-take due to showing formspec from allow_take function
 - 0.9.14: Display errors when failing to take crafted items, or due to other reasons, on the Access Point; fixed a big crafting supplier bug and other small bugs
 - 0.9.13: Add nodebox for a couple of nodes; add better tooltips/descriptions for furnace
 - 0.9.12: Huge Liquids update:
--  - Add liquid [Pump machine](https://github.com/ZenonSeth/logistica/wiki/Logistic-Network:-Liquid-Storage#pump) to automate filling reservoirs from liquids nodes in the world
- -  - Add [Bucket Filler](https://github.com/ZenonSeth/logistica/wiki/Logistic-Network:-Liquid-Storage#bucket-filler) machine
--  - Add [Bucket Emptier](https://github.com/ZenonSeth/logistica/wiki/Logistic-Network:-Liquid-Storage#bucket-emptier) machine
--  - Add Reservoir support for some other liquids (milk + cactus pulp) from `MCL` and `Animalia` + `Ethereal` mods
+  - Add liquid [Pump machine](https://github.com/ZenonSeth/logistica/wiki/Logistic-Network:-Liquid-Storage#pump) to automate filling reservoirs from liquids nodes in the world
+  - Add [Bucket Filler](https://github.com/ZenonSeth/logistica/wiki/Logistic-Network:-Liquid-Storage#bucket-filler) machine
+  - Add [Bucket Emptier](https://github.com/ZenonSeth/logistica/wiki/Logistic-Network:-Liquid-Storage#bucket-emptier) machine
+  - Add Reservoir support for some other liquids (milk + cactus pulp) from `MCL` and `Animalia` + `Ethereal` mods
 - 0.9.11: Add a full-block [Embedded Cable](https://github.com/ZenonSeth/logistica/wiki/Logistic-Network:-Creating-a-Network#embedded-cable). Add a decorative full block [Sivlerin Block](https://github.com/ZenonSeth/logistica/wiki/Craft-Items#silverin-block).
 - 0.9.10: Add i3 Lava Furnace recipe support
 - 0.9.9: Adds support for Mineclone2 and Mineclonia, along minetest_game
