@@ -60,7 +60,7 @@ Notes:
 - The machine has to be turned on to start processing filled buckets.
 - If no reservoir can accept the liquid, it will cycle to the next slot in its input.
 
-## Related Settings
+# Related Settings
 - The large Reservoir (the Obsidian variant) can be enabled/disabled via settings:
 `logistica_enable_large_liquid_tank` : Enable the Large Liquid Tank, default `true`
 
