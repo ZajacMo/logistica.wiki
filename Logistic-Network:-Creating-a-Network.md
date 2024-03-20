@@ -11,7 +11,7 @@ Controllers allow you to rename the network, but this is for visual identificati
 ![image](https://github.com/ZenonSeth/logistica/assets/118483769/10b4dad3-4824-4f9f-8e62-9fbf34335255)
 
 ## Related settings
-- `logistica_network_node_limit` : Sets how many nodes, including cables, a Network can consist of, int, default value: 4000, min: 100, max: 1,000,000.
+- `logistica_network_node_limit` : Sets how many nodes, including cables, a Network can consist of; type: `int`, default value: `4000`, min: `100`, max: `1000000`.
 
 Due to location caching, cables do not add lag for machine operation. Machine operation time (e.g. taking or putting items into the network) only depend on the number of machines, not cables, on the network. However, the above settings _includes_ cables because with more cables, many network changes, by adding or removing cables, result in longer times to re-scan and re-establish the network.
 
