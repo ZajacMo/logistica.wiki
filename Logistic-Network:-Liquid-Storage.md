@@ -17,7 +17,7 @@ Reservoirs come in 2 variations:
 
 # Pump
 
-![logistica_pump](https://github.com/ZenonSeth/logistica/assets/118483769/acb8e248-03b7-4b78-a389-97fa327a610b)
+![pump_gui_v2](https://github.com/ZenonSeth/logistica/assets/118483769/5191fbfb-84a9-4f38-93e0-143ac556b971)
 
 The Pump is a machine that can automatically collect liquid nodes from the world and fill up Reservoirs.
 
@@ -28,6 +28,11 @@ To use a Pump:
   2. Connect the Pump to a network on which Reservoirs are also connected
 - Enable the machine via its GUI
 - The Pump will first fill out any adjacent Reservoirs before attempting to fill any Network-connected Reservoirs
+
+The `Max` Level setting tells the pump when to stop pumping liquid into a network. For example, if it's set to 30 and the pump is pumping water, once there are 30 buckets of water available in the network, the pump will not add more to the network reservoirs. If the amount on the network goes below 30, the pump will once again start pumping liquid until it reaches 30. Setting the `Max` to `0` will make the pump continuously pump liquid into the network without caring how much is already available.
+
+Note that the `Max` only applies to pumping into network reservoirs. Reservoirs that are directly connected to the pump (by being adjacent to it) will be filled to max capacity, regardless of the `Max` setting. 
+
 
 Note that Renewable liquids (like Water) are **not** taken by the pump, allowing you to essentially have an unlimited supply of Water in your Logistics Network.
 
