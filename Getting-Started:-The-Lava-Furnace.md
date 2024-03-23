@@ -16,10 +16,17 @@ As its name implies, the Lava Furnace can only be fueled by Lava. You can place 
 
 When you open the furnace's UI, there is a `[?]` button in the upper right corner that will show you the unique recipes that it can make.
 
-The recipe to make 1 `Silverin Crystal` uses 1 `Silver Sand` and 1 `Ice` (which has a 50% chance of not being used), as well as about 50 milibuckets of Lava (that's 50/1000 of a full bucket, meaning 1 bucket of fuel can make 20 `Silverin Crystals`)
+There are 2 recipes for `Silverin Crystal`s:
 
-Recipe for `Silverin Crystals`:
+1. 1 `Silver Sand` and 1 `Ice` as an additive, which has a 33% chance of being used 
+2. 1 `Silver Sand` and 1 `Snow` as an additive, which has a 50% chance of being used
 
-![NEW silverin crystal recipe](https://github.com/ZenonSeth/logistica/assets/118483769/63d3b41d-bacd-4088-bdc8-97ea132678f2)
+Both recipes use 25 milibuckets of Lava (that's 25/1000 of a full bucket, meaning 1 bucket of fuel can make 40 `Silverin Crystals`)
+
+The two recipe for `Silverin Crystals`:
+
+<img width="700" src="https://github.com/ZenonSeth/logistica/assets/118483769/fdfe4e2d-53ff-46d0-9d65-e7723fc925b5" />
+<img width="700" src="https://github.com/ZenonSeth/logistica/assets/118483769/ba15f677-02d2-44e6-994e-85caa6d271e4" />
+
 
 > **Note if using MCL**: The recipe for making `Silverin Crystals` uses regular `Sand` instead of `Silver Sand`
