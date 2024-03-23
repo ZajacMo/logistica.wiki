@@ -7,25 +7,25 @@ Mass Storage provides an easy way to store stackable items.
 ![image](https://github.com/ZenonSeth/logistica/assets/118483769/a6c71d0a-04da-4da1-8a03-d021706d087f)
 
 
-Mass Storage box provide 1024 item storage for up to 8 different item types by default. This capacity can be upgraded with 4 upgrade lots and 2 different upgrades. Mass Storage needs to be configured with the exact items to store.
+Mass Storage node provide 1024 item storage for up to 8 different item types by default. This capacity can be upgraded with 4 upgrade lots and 2 different upgrades. Mass Storage needs to be configured with the exact items to store.
 
 You can collectively access all Mass Storage on a particular network from an Access Point/Wireless Access Pad.
 
 Features:
 - Can be dug and keeps its Inventory when placed again, allowing easy moving of stored items
 - Can be upgraded to increase inventory size, up to maximum of 5120 items per slot
-- Select Front Image: Selects a stored node to display on the front of the storage box
+- Select Front Image: Selects a stored node to display on the front of the storage node
 - Can Reserve a number of items per slot: Reserved items won't be taken by other machines on the network
 - Can quickly deposit items by punching it with a stack or sneak-punching it for deposit all stack items from your inventory
 - Pull items on/off: When On this storage will actively try to pull from Passive Supplier Chests
 
-# Tool Box
+# Tool Chest
 
 ![image](https://github.com/ZenonSeth/logistica/assets/118483769/36d7bdf9-3a68-4099-b7d0-78a0a5ef472f)
 ![image](https://github.com/ZenonSeth/logistica/assets/118483769/27f17906-5b12-409b-833e-0b01293d485b)
 
 
-The Tool Box provides a large number of storage slots -- but it can only store tools (specifically, items that have a max stack size of 1). Tool Box is also accessed by Requesters to provide items. Tool Box cannot be dug while it contains items (unlike Mass Storage, which will keep its inventory)
+The Tool Chest provides a large number of storage slots -- but it can only store tools (specifically, items that have a max stack size of 1). The Tool Chest is also accessed by Requesters to provide items. Tool Chest cannot be dug while it contains items (unlike Mass Storage, which will keep its inventory)
 
 You can also choose to sort the stored tools by Name, Mod or Wear.
 
