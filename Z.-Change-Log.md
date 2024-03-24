@@ -2,6 +2,7 @@
 
 *For more details for each release, see the [Releases on Github](https://github.com/ZenonSeth/logistica/releases)*
 
+- [1.0.0](https://github.com/ZenonSeth/logistica/releases/tag/1.0.0): Added in-game Guide Book
 - [0.9.18](https://github.com/ZenonSeth/logistica/releases/tag/0.9.18): Adjust several recipes to improve experience; add new Silverin recipe with snow; minor other improvements
 - 0.9.17: Add Max Level to Pump GUI; Generify groups code for future dev work; Fix a few bugs, one which caused crashes
 - 0.9.16: Fix to allow 'swapping' items from access point by delaying take from network until on_take
