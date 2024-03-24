@@ -25,4 +25,4 @@ This guide was written with `minetest_game` in mind, but Logistica also supports
 Some recipes shown in the guide may differ when playing MCL. Generally the substitutes are the closest possible equivalent - e.g. `Sand` instead of `Silver sand` and `Redstone` instead of `Mese`. For exact information refer to your game's built-in crafting guide, or the crafting guide of the `Lava Furnace` for lava furnace specific recipes.
 
 
-![NEW_summary](https://github.com/ZenonSeth/logistica/assets/118483769/e96ed539-bbdb-42ad-9e5c-f2aa5dd05ee6)
+![NEW2_summary](https://github.com/ZenonSeth/logistica/assets/118483769/9ac19b5f-a6c0-4f2e-a2d4-f3f7672f8806)
