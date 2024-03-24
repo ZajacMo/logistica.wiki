@@ -11,7 +11,7 @@ The mod also provides upgradable mass-storage, an Access Point for central acces
 
 An in-game guidebook is available that contains much of the same information as this wiki.
 
-To craft it you need 2 `Silver Sand` (or regular `Sand` if playing MCL`) and 1 `Paper` arranged like so:
+To craft it you need 2 `Silver Sand` (or regular `Sand` if playing MCL) and 1 `Paper` arranged like so:
 
 ![image](https://github.com/ZenonSeth/logistica/assets/118483769/f76f1495-12eb-4c04-9a63-df25f5cc5c63)
 
