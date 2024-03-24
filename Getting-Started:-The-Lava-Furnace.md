@@ -1,3 +1,13 @@
+# In-Game Guidebook
+
+An in-game guidebook is available that contains much of the same information as this wiki.
+
+To craft it you need 2 `Silver Sand` (or regular `Sand` if playing MCL`) and 1 `Paper` arranged like so:
+
+![image](https://github.com/ZenonSeth/logistica/assets/118483769/f76f1495-12eb-4c04-9a63-df25f5cc5c63)
+
+# Silverin Crystals
+
 In order to construct all other Logistica machines, you need a unique material: `Silverin Crystal`s.
 
 `Silverin Crystal`s are produced when Silver Sand is melted with lava and then rapidly cooled down with ice. This is achieved by using the Lava Furnace.
