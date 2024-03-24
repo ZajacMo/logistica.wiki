@@ -7,6 +7,16 @@ The main principle behind this mod is that no item moves unless it is requested 
 
 The mod also provides upgradable mass-storage, an Access Point for central access to all storage, and a Wireless Access Pad to remotely access and Access Point.
 
+# In-Game Guidebook
+
+An in-game guidebook is available that contains much of the same information as this wiki.
+
+To craft it you need 2 `Silver Sand` (or regular `Sand` if playing MCL`) and 1 `Paper` arranged like so:
+
+![image](https://github.com/ZenonSeth/logistica/assets/118483769/f76f1495-12eb-4c04-9a63-df25f5cc5c63)
+
+# Reading the Wiki
+
 To get started see the side bar - the first step are in the [Getting Started](https://github.com/ZenonSeth/logistica/wiki/Getting-Started:-The-Lava-Furnace) page.
 
 ### Note if using Mineclone2/Mineclonia
