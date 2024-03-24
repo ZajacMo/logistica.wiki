@@ -26,7 +26,7 @@ Made in the Lava Furnace using 1 `Glass` as input and 6 `Silverin Slice` as addi
 # Wave Function Maintainer
 ![image](https://github.com/ZenonSeth/logistica/assets/118483769/5ced6bfa-3dab-4002-9da8-5b2828d06822)
 
-Made in the normal crafting grid by putting 1 `Silverin Mirror Box` on top of 1 `Silverin Circuit`. The `Wave Function Maintainer` is a vital component for crafting both the Mass Storage and the Tool Box.
+Made in the normal crafting grid by putting 1 `Silverin Mirror Box` on top of 1 `Silverin Circuit`. The `Wave Function Maintainer` is a vital component for crafting both the Mass Storage and the Tool Chest.
 
 # Silverin Plate
 ![image](https://github.com/ZenonSeth/logistica/assets/118483769/5cf4313b-4714-4ffa-ab64-afe5e85c2631)
