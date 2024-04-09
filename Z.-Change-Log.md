@@ -2,6 +2,7 @@
 
 *For more details for each release, see the [Releases on Github](https://github.com/ZenonSeth/logistica/releases)*
 
+- [1.0.2](https://github.com/ZenonSeth/logistica/releases/tag/1.0.2) Fix some crashes, make machines non-movable by mesecon pistons, other fixes/improvements
 - [1.0.1](https://github.com/ZenonSeth/logistica/releases/tag/1.0.1): Fix issue with Access Point taking specific metadata items; Clear guide history stack on player leave
 - [1.0.0](https://github.com/ZenonSeth/logistica/releases/tag/1.0.0): Added in-game Guide Book
 - [0.9.18](https://github.com/ZenonSeth/logistica/releases/tag/0.9.18): Adjust several recipes to improve experience; add new Silverin recipe with snow; minor other improvements
