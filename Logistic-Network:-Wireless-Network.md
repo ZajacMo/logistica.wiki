@@ -11,6 +11,10 @@ If a Wireless Transmitter is dug or destroyed, or if the Network Controller belo
 
 A wireless Transmitter has a limit of how many Receivers can be connected to it. This setting is configured by server, see the Server Settings guide page at the bottom of the list on the left.
 
+## Related Settings
+
+`max_receivers_per_transmitter` type `Int`: Sets how many Wireless Receivers can be connected to a single Wireless Transmitter (and since each network can only have 1 Transmitter, it also means how many Receivers a single Network can have). Default 100, min 1, max 1000
+
 # Wireless Receiver
 
 <img width="350" src="https://github.com/ZenonSeth/logistica/assets/118483769/c604cb78-4ff3-48f1-8113-7d895afe9ad2" />
