@@ -66,6 +66,11 @@ The Photonizer's job is to convert matter, aka items, into wave packets which ca
 
 The Revered Polarity Photonizer does the opposite - it takes wave packets and converts them into items. Thus it is used in many machines that are capable of taking items from the Logistics Network.
 
+# Wireless Antenna
+![image](https://github.com/ZenonSeth/logistica/assets/118483769/bb1aaab0-06b6-4883-8107-da67c75e9ea8)
+
+The Wireless Antenna is an essential component to crafting the Wireless Transmitter and Wireless Receiver. It is made on the regular crafting grid using the recipe above.
+
 # Wireless Crystal
 ![image](https://github.com/ZenonSeth/logistica/assets/118483769/b636abef-254c-4a58-b472-15fe104def0d)
 
