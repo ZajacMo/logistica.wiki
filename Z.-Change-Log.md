@@ -1,6 +1,7 @@
 # Change Log
+### This change log is for archive purposes only, for the current release nots see the [Releases on Github](https://github.com/ZenonSeth/logistica/releases)
 
-*For more details for each release, see the [Releases on Github](https://github.com/ZenonSeth/logistica/releases)*
+#### Previous, archived, releases changelog
 
 - [1.1.0](https://github.com/ZenonSeth/logistica/releases/tag/1.1.0) Added [Wireless Transmitter and Receiver](https://github.com/ZenonSeth/logistica/wiki/Logistic-Network:-Wireless-Network)
 - [1.0.2](https://github.com/ZenonSeth/logistica/releases/tag/1.0.2) Fix some crashes, make machines non-movable by mesecon pistons, other fixes/improvements
