@@ -1,5 +1,6 @@
 # Change Log
-### This change log is for archive purposes only, for the current release nots see the [Releases on Github](https://github.com/ZenonSeth/logistica/releases)
+## This change log is for archive purposes only!
+## For the current release notes see the [Releases on Github](https://github.com/ZenonSeth/logistica/releases)
 
 #### Previous, archived, releases changelog
 
