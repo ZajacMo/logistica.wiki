@@ -31,7 +31,7 @@ Note that how many items can be sent at one time to a Requester is still limited
 
 # Request Inserter
 
-![image](https://github.com/ZenonSeth/logistica/assets/118483769/5f9c85dd-2be3-4d49-9c32-87e5567ce9d1)
+![inserter_inf](https://github.com/user-attachments/assets/f07edd68-6026-45f4-bd74-fb6c19a56990)
 
 The Request Inserter is used to put items in other nodes outside the network.
 
@@ -42,9 +42,12 @@ To use an Inserter, you must:
 3. Configure exactly which items to put in the target and how many - in the 4 upper slots. If not configured, nothing will be inserted.
 4. Make sure you press the Enable button to enable operation
 
-Request Inserters will request the configured items from the Network and try to keep its target's inventory full of at the minimum the specific items and the exact count. For example, a Request Inserter might be configured to target a Furnace's "fuel" inventory and always try to keep 2 `Coal` in it, while another request inserter targeting the same furnace, but it's "src" inventory can be configured to try and always keep 2 `Iron Ore` in it. 
+There are two modes of operation, per slot (aka each slot can work independently):
 
+1. **When the Inf checkbox below a slot is not ticked**: Request Inserters will request the configured items from the Network and try to keep its target's inventory full of at the minimum the specific items and the exact count. For example, a Request Inserter might be configured to target a Furnace's "fuel" inventory and always try to keep 2 `Coal` in it, while another request inserter targeting the same furnace, but it's "src" inventory can be configured to try and always keep 2 `Iron Ore` in it. 
 If the target inventory of has at least as many, or more, items as the requester is configured to put in it, the requester will not add any more.
+
+2. **When the Inf checkbox below a slot is ticked**: The request inserter will always request that item to try and insert that slot's item into the target inventory, regardless of how many items of that type area already in the slot. In this case, the number of items in the slot determine how many items at a time the inserter will try to add - aka the number of items controls the insertion rate (Note that in practice this only matters for Stack Request Inserters)
 
 Request Inserters check for to obtain the items in the following order:
 
