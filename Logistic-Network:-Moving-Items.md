@@ -2,7 +2,7 @@ Items on the Logistics Network won't move unless they are needed, or can be stor
 
 # Network Importer
 
-![image](https://github.com/ZenonSeth/logistica/assets/118483769/44aa1e86-f439-4cf7-9f9e-2f1b79cf015b)
+![importer_new](https://github.com/user-attachments/assets/41fd237a-21cd-4a7d-b1b0-3951b1da7c57)
 
 Network Importer are used to automatically take items from other nodes (e.g. furnaces) and add them to the network.
 
@@ -11,17 +11,19 @@ To get a Network Importer working you must:
 1. Place it facing a node that has an inventory it can access. Sneak + punch an importer to see its input position.
 2. Select which inventory of the target node to take from - some nodes have multiple inventories, and one must be selected.
 3. Make sure you press the Enable button to enable its functionality.
+4. Optionally, you can configure the importer to only pull specific items by placing them in the Filter List. If the list is empty, the importer will indiscriminately attempt to pull any item, slot by slot, from its input node. 
+5. Optionally, select which machine types the importer will try to insert items into.
 
-Optionally, you can configure the importer to only pull specific items by placing them in the Filter List. If the list is empty, the importer will indiscriminately attempt to pull any item, slot by slot, from its input node. 
+Network importers scan 1 slot, and rotate which slot they take from each time they tick.
 
-Network importers scan 1 slot, and rotate which slot they take from each time they tick. 
+Network Importers prioritize where they put their items in this order, assuming the type of machine to import into is enabled in the Importer's interface:
 
-Network Importers prioritize where they put their items in this order:
+- Fill the requests of any Requesters on the network
+- Fill any Mass or Item Storages (depending on whether item is stackable or not) that can handle this item
+- Fill any passive supply chests (if the chests are configured to accept items from the network)
+- Trash the item if there's any Trashcans connected that accept this kind of item. (see Trashcan)
 
-1. Fill the requests of any Requesters on the network
-2. Fill any Mass Storage that can handle this item
-3. Fill any passive supply chests (if the chests are configured to accept items from the network)
-4. Trash the item if there's any Trashcans connected that accept this kind of item. (see [Trashcan](https://github.com/ZenonSeth/logistica/wiki/Logistic-Network:-Utility-Nodes#trashcan))
+Using the Importer's GUI, you can enable or disable each of the 4 types of machines to import items into, and any disabled won't be added into. If no machine type is enabled to import into, then the Importer won't add any items at all. Note that even when a machine type is enabled, the Importer obeys the configuration of those machines, e.g. if a Passive Supply Chest is marked as "Don't allow storing from network" then the importer won't add into it.
 
 There's 2 version of the Network Importer:
 - `Slow Network Importer`: Takes up to 10 items from a slot at a time, and tries to insert it in the network.
