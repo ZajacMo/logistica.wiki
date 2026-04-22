@@ -2,10 +2,10 @@
 
 ## Hyperspanner
 
-![image](https://github.com/ZenonSeth/logistica/assets/118483769/cd6fed3d-e2f3-4e25-853f-1f9c1157504a)
-![image](https://github.com/ZenonSeth/logistica/assets/118483769/243fec51-d053-4ea3-8767-476a3df2f782)
+![image](images/hyperspanner1.png)
+![image](images/hyperspanner2.png)
 
-![logistica_hyperspanner_adv_usage](https://github.com/user-attachments/assets/a3ba3eb9-447e-48b1-9f71-3d8a0835413e)
+![logistica_hyperspanner_adv_usage](images/hyperspanner_adv.png)
 
 
 A multipurpose engineering tool.

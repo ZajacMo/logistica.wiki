@@ -1,6 +1,6 @@
 
 # Controller
-![image](https://github.com/ZenonSeth/logistica/assets/118483769/d950132e-3c6a-4cba-921f-0340aef6f18e)
+![image](images/controller.png)
 
 A Controller is the node required to create an active network. Exactly one controller can be connected to a network, and removing it will disconnect all other devices connected to the network. 
 
@@ -8,7 +8,7 @@ Controllers allow you to rename the network, but this is for visual identificati
 
 `Logistic Network Controller` Recipe:
 
-![image](https://github.com/ZenonSeth/logistica/assets/118483769/10b4dad3-4824-4f9f-8e62-9fbf34335255)
+![image](images/controller_recipe.png)
 
 ## Related settings
 - `logistica_network_node_limit` : Sets how many nodes, including cables, a Network can consist of; type: `int`, default value: `4000`, min: `100`, max: `1000000`.
@@ -25,14 +25,14 @@ Note that Cables are the only way to extend a network's reach - meaning, machine
 
 # Toggleable Cable
 
-![cable_toggleable](https://github.com/ZenonSeth/logistica/assets/118483769/1aafcd4b-d4eb-463f-bca9-1ccddd69f278)
+![cable_toggleable](images/cable_toggleable.png)
 
 The Toggleable Cable works exactly like a regular cable, but can be right-clicked (aka used) to disconnect it from all other surrounding cables or machines.
 This allows you to make parts of your network easy to disconnect when you don't want to use them (For example, a disconnecting an auto-furnace setup when you don't need it anymore)
 
 # Embedded Cable
 
-![embedded cable](https://github.com/ZenonSeth/logistica/assets/118483769/9c95aed9-3b25-4622-9853-f3a33b4ebe4f)
+![embedded cable](images/cable_embedded.png)
 
 The `Embedded Cable` is a full block that acts like a cable, allowing cables to be run through walls without leaving visible gaps. 
 

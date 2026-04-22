@@ -1,7 +1,7 @@
 # Logistica
 Logistica is an item transport, distribution, and storage mod for Minetest. It is available for download [here](https://content.minetest.net/packages/ZenonSeth/logistica/).
 
-![logo_1](https://github.com/ZenonSeth/logistica/assets/118483769/888d1024-b253-47d3-8f5a-3082bc75257c)
+![logo_1](images/logo.png)
 
 The main principle behind this mod is that no item moves unless it is requested somewhere.
 
@@ -13,7 +13,7 @@ An in-game guidebook is available that contains much of the same information as 
 
 To craft it you need 2 `Silver Sand` (or regular `Sand` if playing MCL) and 1 `Paper` arranged like so:
 
-![image](https://github.com/ZenonSeth/logistica/assets/118483769/f76f1495-12eb-4c04-9a63-df25f5cc5c63)
+![image](images/guidebook.png)
 
 # Reading the Wiki
 
@@ -25,4 +25,4 @@ This guide was written with `minetest_game` in mind, but Logistica also supports
 Some recipes shown in the guide may differ when playing MCL. Generally the substitutes are the closest possible equivalent - e.g. `Sand` instead of `Silver sand` and `Redstone` instead of `Mese`. For exact information refer to your game's built-in crafting guide, or the crafting guide of the `Lava Furnace` for lava furnace specific recipes.
 
 
-![NEW2_summary](https://github.com/ZenonSeth/logistica/assets/118483769/9ac19b5f-a6c0-4f2e-a2d4-f3f7672f8806)
+![NEW2_summary](images/summary.png)

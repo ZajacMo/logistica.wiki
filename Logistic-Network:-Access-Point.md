@@ -1,6 +1,6 @@
 The `Access Point` is a single point of access for all storage on the network.
 
-![NEW access_point](https://github.com/ZenonSeth/logistica/assets/118483769/ecdc9d17-11d6-430f-bc2d-0ca393c54ffe)
+![NEW access_point](images/access_point.png)
 
 The Access Point provides easy access to all Storage devices, and a few other machines - specifically: any Mass Storage, Tool Box, Passive Supply Chests, Vaccuum Supply Chests, Cobble Gen Suppliers and the Crafting Supplier - under one modern interface. 
 

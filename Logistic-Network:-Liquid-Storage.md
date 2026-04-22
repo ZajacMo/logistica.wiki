@@ -1,6 +1,6 @@
 # Reservoirs
 
-![logistica_reservoirs](https://github.com/ZenonSeth/logistica/assets/118483769/0317a6ae-952f-4a40-a365-8d4c2936d753)
+![logistica_reservoirs](images/reservoirs.png)
 
 Reservoirs are portable nodes capable of storing liquids. 
 
@@ -17,7 +17,7 @@ Reservoirs come in 2 variations:
 
 # Pump
 
-![pump_gui_v2](https://github.com/ZenonSeth/logistica/assets/118483769/5191fbfb-84a9-4f38-93e0-143ac556b971)
+![pump_gui_v2](images/pump_gui.png)
 
 The Pump is a machine that can automatically collect liquid nodes from the world and fill up Reservoirs.
 
@@ -38,7 +38,7 @@ Note that Renewable liquids (like Water) are **not** taken by the pump, allowing
 
 # Bucket Filler
 
-![bucket_filler](https://github.com/ZenonSeth/logistica/assets/118483769/f9907721-2a33-494d-8acf-4636d7e677cc)
+![bucket_filler](images/bucket_filler.png)
 
 The Bucket Filler machine connects to a network and can provide the specified filled bucket **On-Demand** (meaning only when something on the network needs it), much like crafting suppliers provide items on-demand.
 
@@ -50,7 +50,7 @@ To use it:
 
 # Bucket Emptier
 
-![bucket_emptier](https://github.com/ZenonSeth/logistica/assets/118483769/23fddce3-93ef-4a0e-b4fe-240c9291c337)
+![bucket_emptier](images/bucket_emptier.png)
 
 The Bucket Emptier accepts filled buckets into its inventory and attempts to empty them into any applicable reservoirs connected to the network.
 The resulting Empty Buckets are put in its output slot, and become available as a passive supply of empty buckets to the connected network

@@ -1,6 +1,6 @@
 # Wireless Transmitter
 
-<img width="350" src="https://github.com/ZenonSeth/logistica/assets/118483769/03e7c84d-9c46-4992-a67e-0b6b3296a96a" />
+<img width="350" src="images/wireless_transmitter.png" />
 
 
 The Wireless Transmitter is a node that allows a network to be extended wirelessly, by connecting to a Wireless Receiver. It isn't necessary to use a Wireless Access Pad, as that synchronizes to an Access Point instead.
@@ -17,7 +17,7 @@ A wireless Transmitter has a limit of how many Receivers can be connected to it.
 
 # Wireless Receiver
 
-<img width="350" src="https://github.com/ZenonSeth/logistica/assets/118483769/c604cb78-4ff3-48f1-8113-7d895afe9ad2" />
+<img width="350" src="images/wireless_receiver.png" />
 
 The Wireless Receiver allows a network to be extended wirelessly, by connecting to a Wireless Transmitter.
 

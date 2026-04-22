@@ -1,7 +1,7 @@
 # Vaccuum Supply Chest
 
-![Vaccuum Supply Chest](https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExd2lnaHRiZXdqMWE0ZWZrZHA0bWVodHp1cG14amp3Z3l3cGMycndkbiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/5FMM3HlwCoUeieRRAg/giphy.gif) 
-![vaccuum_chest_ui_small](https://github.com/ZenonSeth/logistica/assets/118483769/1325d6ea-8d29-4862-9e6c-f97b96209ef1)
+![Vaccuum Supply Chest](images/vaccuum_chest.gif) 
+![vaccuum_chest_ui_small](images/vaccuum_chest_ui.png)
 
 
 The Vaccuum Supply Chest acts like a regular Supply chest, providing items to the network when there's requests or storage pulls items. There are two differences:
@@ -14,9 +14,9 @@ The on/off switch in the Vaccuum Chests's inventory enables whether the chest wi
 
 # Lava Furnace Fueler
 
-<img width="500" src="https://github.com/ZenonSeth/logistica/assets/118483769/a9713668-800e-4e11-a27d-c3754d7653f9"/>
+<img width="500" src="images/lava_furnace_fueler1.png"/>
 
-<img width="500" src="https://github.com/ZenonSeth/logistica/assets/118483769/38136845-e68d-470f-b482-248f108d5fad"/>
+<img width="500" src="images/lava_furnace_fueler2.png"/>
 
 The Lava Furnace Fueler is a Network-connected machine that will attempt to re-fuel a [Lava Furnace](https://github.com/ZenonSeth/logistica/wiki/Getting-Started:-The-Lava-Furnace#the-lava-furnace) from any [Reservoirs](https://github.com/ZenonSeth/logistica/wiki/Logistic-Network:-Liquid-Storage#reservoirs) containing Lava that are connected to the network, thus allowing Automation of the Lava Furnace.
 
@@ -24,7 +24,7 @@ When configured with a minimum level, it will refuel the Lava Furnace it points 
 
 # Cobble Generator Supplier
 
-![cobblegen_supplier](https://github.com/ZenonSeth/logistica/assets/118483769/0a65266c-7998-44aa-8b77-1abd78cf3dee)
+![cobblegen_supplier](images/cobblegen_supplier.png)
 
 The Cobble Generator Supplier acts as a supplier that generates Cobble and stores a small buffer in its inventory, providing it as a passive supply to the Network its connected to. By default it produces 1 Cobble every 2 seconds, but can be upgraded to produce up to 4 every 2 seconds.
 
@@ -34,7 +34,7 @@ The answer is: to reduce lag. Breaking a node causes a rather expensive update t
 
 # Trashcan
 
-![trashcan](https://github.com/ZenonSeth/logistica/assets/118483769/d18ec686-6296-45a2-bf28-019e9bb0cf4c)
+![trashcan](images/trashcan.png)
 
 The trashcan is a node that deletes items. You can use it stand-alone without connecting it to a network - any time you delete an item it goes into the Last Deleted Item slot, allowing you to recover the very last item you deleted.
 

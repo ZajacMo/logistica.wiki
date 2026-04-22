@@ -4,7 +4,7 @@ An in-game guidebook is available that contains much of the same information as 
 
 To craft it you need 2 `Silver Sand` (or regular `Sand` if playing MCL`) and 1 `Paper` arranged like so:
 
-![image](https://github.com/ZenonSeth/logistica/assets/118483769/f76f1495-12eb-4c04-9a63-df25f5cc5c63)
+![image](images/guidebook.png)
 
 # Silverin Crystals
 
@@ -18,7 +18,7 @@ The Lava Furnace can also cook regular recipes in half the regular cooking time,
 
 The recipe to make the lava furnace uses 2 `Clay` Blocks, 1 `Obsidian Brick`, 2 `Empty Buckets` and 4 `Steel Ingots` arranged like so:
 
-![image](https://github.com/ZenonSeth/logistica/assets/118483769/b4d0fa43-e89f-4e10-b06b-6601cc2a4021)
+![image](images/lava_furnace_recipe.png)
 
 > **Note if using MCL**: The recipe uses the same ingredients, but an `Obsidian Block` is used instead of the `Obsidian Brick`. 
 
@@ -35,8 +35,8 @@ Both recipes use 25 milibuckets of Lava (that's 25/1000 of a full bucket, meanin
 
 The two recipe for `Silverin Crystals`:
 
-<img width="700" src="https://github.com/ZenonSeth/logistica/assets/118483769/fdfe4e2d-53ff-46d0-9d65-e7723fc925b5" />
-<img width="700" src="https://github.com/ZenonSeth/logistica/assets/118483769/ba15f677-02d2-44e6-994e-85caa6d271e4" />
+<img width="700" src="images/lava_furnace_crystal1.png" />
+<img width="700" src="images/lava_furnace_crystal2.png" />
 
 
 > **Note if using MCL**: The recipe for making `Silverin Crystals` uses regular `Sand` instead of `Silver Sand`

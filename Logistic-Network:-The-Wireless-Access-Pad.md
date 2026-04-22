@@ -1,14 +1,14 @@
 # The Wireless Access Pad
 
-![the_wap](https://github.com/ZenonSeth/logistica/assets/118483769/58332675-a67a-4db0-b450-e606afd8854e)
-![the_wap_recipe](https://github.com/ZenonSeth/logistica/assets/118483769/f1429ab6-ea74-4029-8695-5b4f6153a596)
+![the_wap](images/wap.png)
+![the_wap_recipe](images/wap_recipe.png)
 
 
 The Wireless Access Pad is a handheld device that allows you to access your Network Storage from potentially unlimited distance by synchronizing to an [Access Point](https://github.com/ZenonSeth/logistica/wiki/Logistic-Network:-Access-Point) on your network.
 
 It provides the exact same interface as the [Access Point](https://github.com/ZenonSeth/logistica/wiki/Logistic-Network:-Access-Point):
 
-![image](https://github.com/ZenonSeth/logistica/assets/118483769/2040f7a2-18ed-4fb8-ad98-151d457b868e)
+![image](images/wap_access_point.png)
 
 
 A video guide is available here: https://youtu.be/tx3YbpxHEdM
@@ -24,8 +24,8 @@ To use a Wireless Access Pad:
 
 # The Wireless Upgrader
 
-![wireless_upgrader](https://github.com/ZenonSeth/logistica/assets/118483769/4746f9e4-cb02-446d-9456-a1aaa62d853a)
-![wireless_upgrader_ui](https://github.com/ZenonSeth/logistica/assets/118483769/e0adf35f-7579-4a82-8153-b23bc3e28a88)
+![wireless_upgrader](images/wireless_upgrader.png)
+![wireless_upgrader_ui](images/wireless_upgrader_ui.png)
 
 The Wireless Upgrader is a machine used to upgrade the Wireless Access Pad's range.
 

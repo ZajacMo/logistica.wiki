@@ -2,7 +2,7 @@ Logistica provides two options for autocrafting.
 
 # Crafting Supplier
 
-![crafting_supplier](https://github.com/ZenonSeth/logistica/assets/118483769/da28585d-d8f3-44cc-bbf0-af528651843f)
+![crafting_supplier](images/crafting_supplier.png)
 
 The Crafting Supplier is a powerful on-demand supplier that crafts items on the fly, meaning it only crafts when asked for an item it can produce.
 
@@ -14,6 +14,6 @@ These machines also interface with the Access Point and Wireless Access Pad, so 
 
 # Autocrafter
 
-![autocrafter](https://github.com/ZenonSeth/logistica/assets/118483769/6f3e8544-c2f4-46e6-9300-592f45212fbe)
+![autocrafter](images/autocrafter.png)
 
 The Autocrafter is simple a non-network machine that simply crafts from its input to the output. It does not interface directly with a network but can be accessed by both Network Importers and Request Inserters to feed it to/from the network.

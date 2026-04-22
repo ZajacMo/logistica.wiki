@@ -2,7 +2,7 @@ Items on the Logistics Network won't move unless they are needed, or can be stor
 
 # Network Importer
 
-![importer_new](https://github.com/user-attachments/assets/41fd237a-21cd-4a7d-b1b0-3951b1da7c57)
+![importer_new](images/importer.png)
 
 Network Importer are used to automatically take items from other nodes (e.g. furnaces) and add them to the network.
 
@@ -33,7 +33,7 @@ Note that how many items can be sent at one time to a Requester is still limited
 
 # Request Inserter
 
-![inserter_inf](https://github.com/user-attachments/assets/f07edd68-6026-45f4-bd74-fb6c19a56990)
+![inserter_inf](images/inserter.png)
 
 The Request Inserter is used to put items in other nodes outside the network.
 
