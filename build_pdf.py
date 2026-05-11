@@ -230,7 +230,7 @@ def preprocess_kramdown(md_content):
         if width_match:
             width = width_match.group(1)
             # Create a class name from width percentage
-            width_class = f' width-{width.replace("%", "")}'
+            width_class = f'width-{width.replace("%", "")}'
             return f'<img src="{path}" alt="{alt}" class="{width_class}" />'
 
         return f'![{alt}]({path})'
@@ -306,6 +306,14 @@ def extract_headings(md_content):
     return headings
 
 
+def get_h1_title(md_content):
+    """Extract H1 title from markdown content."""
+    for line in md_content.split('\n'):
+        if line.startswith('# '):
+            return line[2:].strip()
+    return None
+
+
 def estimate_pages_by_content(html_content):
     """Estimate page count based on HTML content length."""
     # WeasyPrint roughly does ~3500 chars per page with our font size
@@ -342,12 +350,15 @@ def create_combined_pdf(md_files, output_path, css):
     # First pass: generate TOC with placeholder page numbers and build the PDF
     print("  Building PDF structure...")
 
-    # Collect all headings
+    # Collect all headings and H1 titles
     section_headings = {}
+    section_h1_titles = {}  # Maps stem -> H1 title
     for md_file in md_files:
         with open(md_file, 'r', encoding='utf-8') as f:
             md_content = f.read()
         section_headings[md_file.stem] = extract_headings(md_content)
+        h1 = get_h1_title(md_content)
+        section_h1_titles[md_file.stem] = h1 if h1 else md_file.stem
 
     # Build TOC HTML with placeholder page numbers
     toc_html = """
@@ -355,9 +366,10 @@ def create_combined_pdf(md_files, output_path, css):
     <ul class="toc-list">
     """
     for md_file in md_files:
-        title = md_file.stem
-        toc_html += f'    <li><a href="#{title}">{title}</a> <span class="page-num" data-page="{title}">-</span></li>\n'
-        for level, heading_text in section_headings.get(title, []):
+        title = section_h1_titles.get(md_file.stem, md_file.stem)
+        anchor = md_file.stem  # Use stem as anchor
+        toc_html += f'    <li><a href="#{anchor}">{title}</a> <span class="page-num" data-page="{anchor}">-</span></li>\n'
+        for level, heading_text in section_headings.get(md_file.stem, []):
             if level == 'h2':
                 heading_escaped = heading_text.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
                 toc_html += f'        <ul class="toc-h2"><li><a href="#{heading_escaped}">{heading_text}</a></li></ul>\n'
@@ -445,23 +457,30 @@ def create_combined_pdf(md_files, output_path, css):
             toc_page = page_num
             break
 
-    # Find section start pages by looking for section titles after TOC
-    section_ids = [md_file.stem for md_file in md_files if md_file.stem != "首页"]
+    # Find section start pages by looking for H1 titles after TOC
+    # Use actual H1 titles, not filenames
+    section_titles = [section_h1_titles.get(md_file.stem) for md_file in md_files if md_file.stem != "首页"]
+    section_titles = [t for t in section_titles if t]  # Remove None
     section_pages_dict = {}
 
+    import re
     for page_num, page in enumerate(reader.pages, 1):
         if page_num <= toc_page:
             continue
         text = page.extract_text()
         if not text:
             continue
-        # Check if this page starts with any section (check first 100 chars)
-        page_start = text[:100]
-        for section_id in section_ids:
-            if section_id in page_start:
-                section_pages_dict[section_id] = page_num
-                section_ids.remove(section_id)
-                break
+        # Check if this page starts with a section title followed by newline
+        page_start = text[:50]
+        for title in section_titles:
+            if page_start.startswith(title):
+                after = page_start[len(title):]
+                if after and after[0] == '\n':
+                    # Use stem as key but title for display
+                    stem = [k for k, v in section_h1_titles.items() if v == title and k != "首页"]
+                    if stem:
+                        section_pages_dict[stem[0]] = page_num
+                    break
 
     # Find 首页 page
     home_page = 1
@@ -469,7 +488,7 @@ def create_combined_pdf(md_files, output_path, css):
     # Update TOC with correct page numbers
     print(f"  首页 starts on page {home_page}")
     print(f"  目录 on page {toc_page}")
-    for section_id, page in section_pages_dict.items():
+    for section_id, page in sorted(section_pages_dict.items(), key=lambda x: x[1]):
         print(f"  {section_id} starts on page {page}")
 
     # Rebuild with correct page numbers
@@ -484,10 +503,11 @@ def create_combined_pdf(md_files, output_path, css):
     for md_file in md_files:
         if md_file.stem == "首页":
             continue
-        title = md_file.stem
-        page_num = section_pages_dict.get(title, toc_page)
-        toc_html_updated += f'    <li><a href="#{title}">{title}</a> <span class="page-num">{page_num}</span></li>\n'
-        for level, heading_text in section_headings.get(title, []):
+        stem = md_file.stem
+        h1_title = section_h1_titles.get(stem, stem)
+        page_num = section_pages_dict.get(stem, toc_page)
+        toc_html_updated += f'    <li><a href="#{stem}">{h1_title}</a> <span class="page-num">{page_num}</span></li>\n'
+        for level, heading_text in section_headings.get(stem, []):
             if level == 'h2':
                 heading_escaped = heading_text.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
                 toc_html_updated += f'        <ul class="toc-h2"><li><a href="#{heading_escaped}">{heading_text}</a></li></ul>\n'
